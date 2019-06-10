@@ -40,11 +40,17 @@ I assumed that there is an API gateway as a single entry point in front of the m
 ### 11. What is Bifrost
 * I just called the whole system with this name Bifrost cause it’s like a bridge connecting applications with email services. For more information take a look at this [https://en.wikipedia.org/wiki/Bifr%C3%B6st](https://en.wikipedia.org/wiki/Bifr%C3%B6st)
 ## Improvements:
-1. Release all separated part like services as a Laravel dependent package to make micro-service uses these package as its own dependencies.
-2. Perform a load and performance testing to make sure about the architecture and fix probable issues.
-3. Inserting a mechanism to put off each email service if not abled to send emails after n times of retries then send a notification to administrator or slack channel about the problem.
-4. Considering limitation per months or year for each email service sending.
-5. Using RabbitMQ as a queue handler for sending emails and Laravel queue for saving emails.
-6. Adding VueJS pagination for emails list.
-7. Creating a log service to handle all logs and sending them to a centralized log service like Kibana.
+**1.** Release all separated part like services as a Laravel dependent package to make micro-service uses these package as its own dependencies.
+
+**2.** Perform a load and performance testing to make sure about the architecture and fix probable issues.
+
+**3.** Inserting a mechanism to put off each email service if not abled to send emails after n times of retries then send a notification to administrator or slack channel about the problem.
+
+**4.** Considering limitation per months or year for each email service sending.
+
+**5.** Using RabbitMQ as a queue handler for sending emails and Laravel queue for saving emails.
+
+**6.** Adding VueJS pagination for emails list.
+
+**7.** Creating a log service to handle all logs and sending them to a centralized log service like Kibana.
 
