@@ -1,2 +1,2 @@
-![email micro-service](https://drive.google.com/open?id=1DRKJzNXaHC3ZwKYBa2DL0AgRjki3OaMZ.png)
+![email micro-service](https://github.com/3ehrang/email-service-api/blob/master/public/images/Mail%20Microservice%20Bifrost.png)
 Welcome to the email-service-api wiki!
