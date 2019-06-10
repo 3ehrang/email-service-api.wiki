@@ -1,3 +1,4 @@
+![Bifrsot Micro-Service](https://github.com/3ehrang/email-service-api/blob/master/public/images/Mail%20Microservice%20Bifrost.png)
 ## Assumption:
 
 I assumed that there is an API gateway as a single entry point in front of the micro-service, which is responsible for authentication.
@@ -37,7 +38,7 @@ I assumed that there is an API gateway as a single entry point in front of the m
 * System used simple JSend response format for unification and testing purpose.
 ### 10. Log
 * I added a log formatter in order to unify all logs format but I desire to add a log service to handle all logs.
-### 11. What is Bifrost
+### 11. What is Bifrost :)
 * I just called the whole system with this name Bifrost cause it’s like a bridge connecting applications with email services. For more information take a look at this [https://en.wikipedia.org/wiki/Bifr%C3%B6st](https://en.wikipedia.org/wiki/Bifr%C3%B6st)
 ## Improvements:
 **1.** Release all separated part like services as a Laravel dependent package to make micro-service uses these package as its own dependencies.
